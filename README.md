@@ -25,7 +25,9 @@ docker compose up --build -d --wait
 Otwórz [localhost:8501](http://localhost:8501).
 
 Załóż konto w zakładce **Utwórz konto**. Rejestracja wymaga poprawnego e-maila
-i hasła o długości 12–256 znaków. Panel administratora został usunięty;
+i hasła o długości 12–256 znaków, zawierającego małą i dużą literę, cyfrę
+(0–9) oraz znak specjalny, np. `!`, `@` lub `#`. Spacja nie zastępuje znaku
+specjalnego. Panel administratora został usunięty;
 istniejące konta zachowują swoje dane i mogą nadal się logować.
 
 Po zalogowaniu:
@@ -65,6 +67,42 @@ Rozmowę z modelem w kontenerze można przetestować poleceniem:
 ```powershell
 docker compose exec ollama ollama run qwen3.5:4b
 ```
+
+## Opcjonalnie: dostęp przez internet
+
+Stały, darmowy adres zapewnia ngrok. Załóż konto ngrok i zapisz token lokalnie:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\ustaw-ngrok.ps1
+```
+
+Ustaw adres przypisany do swojego konta ngrok (Domains), a następnie uruchom aplikację z tunelem:
+
+```powershell
+$env:NGROK_URL = "https://twoj-adres.ngrok-free.dev"
+docker compose -f compose.yaml -f compose.ngrok.yaml up --build -d --wait
+```
+
+Wariant z NVIDIA:
+
+```powershell
+docker compose -f compose.yaml -f compose.gpu.yaml -f compose.ngrok.yaml up --build -d --wait
+```
+
+Adres konta, widoczny w panelu ngrok w sekcji Domains, nie zmienia się po restarcie.
+Każda osoba uruchamiająca własny serwer używa swojego tokenu i adresu ngrok.
+Osoby odwiedzające gotową stronę korzystają tylko z przeglądarki.
+Komputer z Dockerem musi pozostawać włączony i mieć internet.
+Przy pierwszym wejściu ngrok może pokazać przycisk **Visit Site**.
+
+Token zapisany w `.secrets/ngrok.yml` jest wykluczony z Gita i obrazu Dockera.
+Tunel nie ma dostępu do wolumenu SQLite ani sieci Ollamy. Zwykłe uruchomienie
+projektu pozostaje lokalne; publiczny dostęp włącza osobny plik Compose.
+Przed publikacją wyłączane jest dawne testowe logowanie `admin/admin`,
+z zachowaniem danych. Własne konto załóż przez rejestrację.
+
+[Pełna instrukcja ngrok i zatrzymywanie tunelu](NGROK.md).
+[Alternatywne warianty Cloudflare](HOSTING.md).
 
 ## Przyspieszenie NVIDIA
 
@@ -201,3 +239,81 @@ Nie zmieniają danych użytkowników. Testowanie samego modelu wymaga działają
 - [Ollama w Dockerze](https://docs.ollama.com/docker)
 - [Kolejność uruchamiania usług](https://docs.docker.com/compose/how-tos/startup-order/)
 - [Obsługa GPU](https://docs.docker.com/compose/how-tos/gpu-support/)
+
+
+## Doradca reagujący na pracę
+
+Przy wejściu do profilu oraz po zmianie komórki matury czat może sam pokazać
+krótką poradę. Tekst oznaczony „Podpowiedź aplikacji” pochodzi z Pythona i nie
+wymaga zapytania do LLM. Pierwsza zmiana komórki wywołuje jedną wskazówkę na
+sesję. Przełącznik nad rozmową wyłącza podpowiedzi.
+
+Zmiany w profilu pozostają robocze do naciśnięcia przycisku zapisu. Czat nie
+zapisuje ocen. Przyciski pomocy, porównanie dwóch propozycji i wybór priorytetu
+działają także przy niedostępnym modelu. Jawne polecenia preferencji sprawdza
+Python; zwykłe pytanie nie zmienia ustawień. Nietypowa, niejednoznaczna prośba
+może wymagać doprecyzowania.
+
+## Dokumentacja końcowa i ocena
+
+Dokumentacja i harmonogram z terminem 20.12.2026 znajdują się w `dokumentacja/`.
+Zawierają pełny ERD, opis algorytmu, ograniczenia i wyniki sprawdzeń.
+19.12.2026 przeszły 64 testy aplikacji. Porównano cztery różne lokalne modele na RTX 4060 Ti:
+Qwen3.5:4b, Gemma3:4b, Llama3.2:3b i Phi-4 Mini:3.8b. Każdy dostał te same 12 pytań
+w dwóch seriach, czyli po 24 mierzone odpowiedzi. Przed każdym odtworzono kontener Ollamy.
+Mierzono czas, RAM, VRAM, wykorzystanie GPU i format odpowiedzi; przejrzano również ich treść.
+Mediany czasu: qwen3.5:4b 2.06 s, gemma3:4b 2.46 s, llama3.2:3b 1.64 s, phi4-mini:3.8b 1.93 s.
+Wyniki jednego komputera nie gwarantują takiej samej szybkości ani poprawności każdej porady.
+Szczegóły: [porównanie modeli](badania/POROWNANIE_LLM.md) i rozdział 6.5 dokumentacji.
+Nagrania opisano w rozdziale 6.8. Siedem filmów znajduje się w
+[dokumentacja/nagrania](dokumentacja/nagrania); są pobierane razem z repozytorium.
+Przygotowano lżejsze kopie z zachowaną rozdzielczością i dźwiękiem. W pierwszym
+filmie zasłonięto obszary pól hasła. Dokumentacja i filmy nie wchodzą do obrazu Docker.
+Osobny PDF w dokumentacja/ opisuje dzisiejsze prace prostym językiem do prezentacji.
+Pliki w `dokumentacja/dowody/` zawierają dane syntetyczne i rzeczywiste wyniki.
+
+Powtórzenie oceny nie zmienia prawdziwych kont, bo używa baz tymczasowych:
+
+```powershell
+docker compose exec -T app python -m unittest discover -s tests -v
+docker compose exec -T app python -m narzedzia.ocena_modelu --output /tmp/ocena_modelu.json
+docker compose exec -T app python -m narzedzia.ocena_integracji --output /tmp/ocena_integracji.json
+```
+
+Po pomiarze pliki JSON można skopiować z kontenera komendą `docker cp`.
+Przykładowy odczyt pamięci: `docker stats --no-stream`. Przy wariancie NVIDIA
+wykorzystano też `docker compose exec ollama nvidia-smi`. Odczyt VRAM dotyczy
+całej karty, a największa próbka nie jest dokładnym chwilowym maksimum.
+Ocena techniczna nie zastępuje badania trafności rekomendacji z kandydatami.
+
+
+### Brakujące dane i bezczynność
+
+Doradca wskazuje, czego brakuje w zapisanym profilu: wyników matury,
+potwierdzenia ich kompletu, ankiety lub lokalizacji. Imię i kwalifikacje
+zawodowe są opcjonalne. Ten sam zestaw braków nie wywołuje kolejnych wiadomości
+przy każdym odświeżeniu widoku.
+
+Po 5 minutach bezczynności w widocznej karcie może pojawić się jedno pytanie:
+„Jesteś jeszcze tutaj?”. Pisanie, ruch myszy, kliknięcia i przewijanie resetują
+zegar. Po powrocie z ukrytej karty czas jest liczony od nowa. Przypomnienie
+można wyłączyć w „Ustawieniach podpowiedzi”. Nie jest to automatyczne wylogowanie.
+
+Te komunikaty nie wywołują LLM. Komponent zegara obserwuje wyłącznie zdarzenia
+aktywności; nie odczytuje ani nie wysyła treści roboczych formularzy. Do Pythona
+przekazuje tylko liczbę sekund przy pojedynczym zdarzeniu bezczynności.
+Zegar działa w otwartej aplikacji, bez dodatkowego serwera lub instalacji Node.
+Test JavaScript można opcjonalnie wykonać lokalnie: `node tests/test_aktywnosc.mjs`.
+
+### Pliki do przeczytania i prezentacji
+
+- [Dokumentacja Word](dokumentacja/Dokumentacja_projektu.docx)
+- [Dokumentacja PDF](dokumentacja/Dokumentacja_projektu.pdf)
+- [Co zrobiliśmy dzisiaj — prosty opis do prezentacji](dokumentacja/Co_zrobilismy_dzisiaj_19_12_2026.pdf)
+- [Harmonogram Gantta](dokumentacja/harmonogram/Harmonogram_do_20_12_2026.pdf)
+- [Pełny ERD](dokumentacja/ERD_pelny.pdf)
+- [Porównanie czterech LLM i instrukcja powtórzenia](badania/POROWNANIE_LLM.md)
+
+Do uruchomienia projektu wystarczy podstawowe polecenie Compose z początku
+instrukcji. Dodatkowe modele służą porównaniu i nie są pobierane przy zwykłym
+uruchomieniu aplikacji. Pliki modeli i prywatne konta pozostają w wolumenach.

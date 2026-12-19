@@ -1,0 +1,44 @@
+[
+  {
+    "plik": "01_rejestracja_i_logowanie.mp4",
+    "zrodlo_bajty": 5024655,
+    "git_bajty": 5024655,
+    "czas": "00:02:03.20"
+  },
+  {
+    "plik": "02_profil_matura_i_kwalifikacje.mp4",
+    "zrodlo_bajty": 66692610,
+    "git_bajty": 7605701,
+    "czas": "00:02:18.10"
+  },
+  {
+    "plik": "03_ankieta_i_ponowny_zapis.mp4",
+    "zrodlo_bajty": 47503971,
+    "git_bajty": 5590029,
+    "czas": "00:01:32.37"
+  },
+  {
+    "plik": "04_ranking_i_zmiana_priorytetu.mp4",
+    "zrodlo_bajty": 10340962,
+    "git_bajty": 1101477,
+    "czas": "00:00:19.90"
+  },
+  {
+    "plik": "05_katalog_mapa_i_ulubione.mp4",
+    "zrodlo_bajty": 105359076,
+    "git_bajty": 12146655,
+    "czas": "00:02:20.87"
+  },
+  {
+    "plik": "06_rozmowa_z_doradca.mp4",
+    "zrodlo_bajty": 32472009,
+    "git_bajty": 3450943,
+    "czas": "00:00:58.33"
+  },
+  {
+    "plik": "07_przypomnienie_o_bezczynnosci.mp4",
+    "zrodlo_bajty": 36025588,
+    "git_bajty": 3708006,
+    "czas": "00:01:09.23"
+  }
+]

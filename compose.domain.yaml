@@ -1,0 +1,37 @@
+services:
+  app:
+    networks: [default, public_front]
+    restart: unless-stopped
+
+  ollama:
+    restart: unless-stopped
+
+  hosting-przygotowanie:
+    build: .
+    image: rekomendacje-studiow-app
+    command: ["python", "-m", "app.hosting"]
+    volumes:
+      - sqlite_data:/data
+    depends_on:
+      app:
+        condition: service_healthy
+    restart: "no"
+    healthcheck:
+      disable: true
+
+  tunel:
+    image: cloudflare/cloudflared@sha256:4955524aeaa379e154023d5a027c250f7b35041a2e7e950cf13f144bc9b9c5ba
+    command: ["tunnel", "--no-autoupdate", "--protocol", "http2", "--metrics", "0.0.0.0:2000", "run", "--token-file", "/run/secrets/cloudflare_token"]
+    networks: [public_front]
+    secrets: [cloudflare_token]
+    depends_on:
+      hosting-przygotowanie:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+networks:
+  public_front:
+
+secrets:
+  cloudflare_token:
+    file: ./.secrets/cloudflare-token.txt

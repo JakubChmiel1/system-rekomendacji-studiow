@@ -9,7 +9,7 @@ import streamlit as st
 
 from app import dane
 from app.database import polaczenie
-from app.konta import utworz_konto, zaloguj
+from app.konta import utworz_konto, zaloguj, WYMAGANIA_HASLA
 from app.rekomendacje import filtruj, top_kierunki
 from app.ustawienia import OBSZARY, POZIOMY, PRZEDMIOTY, PYTANIA, TRYBY
 
@@ -53,7 +53,8 @@ def ekran_logowania():
             with rejestracja:
                 with st.form("rejestracja"):
                     email = st.text_input("Adres e-mail",placeholder="twoj@email.pl",key="email_rejestracji")
-                    haslo = st.text_input("Nowe hasło",type="password",help="Od 12 do 256 znaków.",key="nowe_haslo")
+                    haslo = st.text_input("Nowe hasło",type="password",help=WYMAGANIA_HASLA,key="nowe_haslo")
+                    st.caption(WYMAGANIA_HASLA)
                     powtorzenie = st.text_input("Powtórz hasło",type="password")
                     wyslane = st.form_submit_button("Utwórz moje konto",type="primary",width="stretch")
                 if wyslane:
@@ -199,8 +200,10 @@ def katalog(konto,profil,oferty,ulubione):
 
 def profil(konto,profil,wyniki,kwalifikacje):
     st.subheader("Zacznij od siebie")
-    st.caption("Zapisane wyniki i kwalifikacje wykorzystamy w Twoim rankingu. Możesz je później zmienić.")
-    with st.form("profil_kandydata"):
+    st.caption("Zmiany pozostają robocze, dopóki nie naciśniesz przycisku zapisu. Ranking korzysta z zapisanych danych.")
+    from app.podpowiedzi import zglos_zdarzenie
+    wersja = st.session_state.get("wersja_edytora_profilu", 0)
+    with st.container():
         a,b = st.columns(2)
         with a:
             imie = st.text_input("Jak masz na imię?",value=profil.get("imie") or "",max_chars=80)
@@ -213,7 +216,7 @@ def profil(konto,profil,wyniki,kwalifikacje):
         st.markdown("**Wyniki matury**")
         st.caption("Dodaj wiersz dla każdego przedmiotu i poziomu. Dla przedmiotów zdawanych ponownie możesz podać różne lata.")
         tabela = pd.DataFrame(wyniki,columns=["przedmiot","poziom","wynik_procentowy","rok_matury"])
-        tabela = st.data_editor(tabela,num_rows="dynamic",hide_index=True,width="stretch",key="edytor_matury",column_config={
+        tabela = st.data_editor(tabela,num_rows="dynamic",hide_index=True,width="stretch",key=f"edytor_matury_{wersja}",on_change=zglos_zdarzenie,args=(st.session_state,"edycja_matury"),column_config={
             "przedmiot":st.column_config.SelectboxColumn("Przedmiot",options=PRZEDMIOTY,required=True),
             "poziom":st.column_config.SelectboxColumn("Poziom",options=POZIOMY,required=True,default="podstawowy"),
             "wynik_procentowy":st.column_config.NumberColumn("Wynik (%)",min_value=0,max_value=100,required=True,format="%.1f"),
@@ -222,12 +225,14 @@ def profil(konto,profil,wyniki,kwalifikacje):
         kompletne = st.checkbox("Wpisałem wszystkie zdawane przedmioty maturalne",value=bool(profil.get("matura_uzupelniona")))
         st.caption("Dopiero komplet wyników pozwala traktować brak przedmiotu jako informację do sprawdzania wymagań uczelni.")
         st.markdown("**Kwalifikacje zawodowe**")
-        kwal = st.data_editor(pd.DataFrame(kwalifikacje,columns=["kod_kwalifikacji","nazwa_kwalifikacji"]),num_rows="dynamic",hide_index=True,width="stretch",key="edytor_kwalifikacji",column_config={"kod_kwalifikacji":st.column_config.TextColumn("Kod, np. INF.04",max_chars=30),"nazwa_kwalifikacji":st.column_config.TextColumn("Nazwa kwalifikacji",max_chars=250)})
-        wyslane = st.form_submit_button("Zapisz profil i przelicz ranking",type="primary",width="stretch")
+        kwal = st.data_editor(pd.DataFrame(kwalifikacje,columns=["kod_kwalifikacji","nazwa_kwalifikacji"]),num_rows="dynamic",hide_index=True,width="stretch",key=f"edytor_kwalifikacji_{wersja}",on_change=zglos_zdarzenie,args=(st.session_state,"edycja_kwalifikacji"),column_config={"kod_kwalifikacji":st.column_config.TextColumn("Kod, np. INF.04",max_chars=30),"nazwa_kwalifikacji":st.column_config.TextColumn("Nazwa kwalifikacji",max_chars=250)})
+        wyslane = st.button("Zapisz profil i przelicz ranking",type="primary",width="stretch")
     if wyslane:
         try:
             dane.zapisz_profil(konto["id"],imie,typ,tryb,kompletne,tabela.where(pd.notnull(tabela),None).to_dict("records"),kwal.where(pd.notnull(kwal),None).to_dict("records"))
             st.session_state["komunikat"]="Profil został zapisany. Ranking uwzględnia aktualne wyniki."
+            st.session_state["wersja_edytora_profilu"] = wersja + 1
+            zglos_zdarzenie(st.session_state,"zapis_profilu")
             st.rerun()
         except ValueError as blad: st.error(str(blad))
 

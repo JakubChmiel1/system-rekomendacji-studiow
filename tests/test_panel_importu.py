@@ -12,6 +12,55 @@ from app.konta import utworz_konto
 
 
 class TestInterfejsu(unittest.TestCase):
+    def test_rejestracja_odrzuca_same_cyfry_i_pokazuje_wymagania(self):
+        self.app.text_input(key='email_rejestracji').set_value('nowy@example.test')
+        self.app.text_input(key='nowe_haslo').set_value('123456123456')
+        next(x for x in self.app.text_input if x.label=='Powtórz hasło').set_value('123456123456')
+        next(x for x in self.app.button if x.label=='Utwórz moje konto').click().run(timeout=30)
+        self.assertFalse(self.app.exception)
+        self.assertTrue(any('dużą literę' in x.value and 'znak specjalny' in x.value for x in self.app.error))
+        self.assertTrue(any('mała litera' in x.value and 'duża litera' in x.value for x in self.app.caption))
+        with polaczenie() as baza:
+            self.assertIsNone(baza.execute('SELECT id FROM uzytkownicy WHERE email=?',('nowy@example.test',)).fetchone())
+
+    def test_braki_i_jedno_przypomnienie_bez_zmiany_ocen(self):
+        from types import SimpleNamespace
+        user=self.login()
+        self.assertTrue(any('W zapisanych danych brakuje' in w['tresc'] for w in dane.pobierz_wiadomosci(user)))
+        with patch('app.aktywnosc._monitor',return_value=SimpleNamespace(bezczynnosc={'sekundy':300})):
+            self.app.run(timeout=30)
+            self.app.run(timeout=30)
+        self.assertFalse(self.app.exception)
+        wiadomosci=dane.pobierz_wiadomosci(user)
+        self.assertEqual(sum('Jesteś jeszcze tutaj?' in w['tresc'] for w in wiadomosci),1)
+        self.assertEqual(dane.pobierz_wyniki(user),[])
+        self.assertEqual(dane.pobierz_ankiete(user),{})
+
+    def test_podpowiedz_po_zmianie_i_wylaczenie_pomocy(self):
+        user=self.login()
+        self.app.radio(key="nawigacja").set_value("Mój profil").run(timeout=30)
+        self.app.session_state['zdarzenie_doradcy']='edycja_matury'
+        self.app.run(timeout=30)
+        historia=dane.pobierz_wiadomosci(user)
+        self.assertEqual(sum('uzupełniasz wyniki' in w['tresc'] for w in historia),1)
+        self.app.run(timeout=30)
+        self.assertEqual(len(dane.pobierz_wiadomosci(user)),len(historia))
+        self.assertEqual(dane.pobierz_wyniki(user),[])
+        self.app.toggle(key='aktywne_podpowiedzi').set_value(False).run(timeout=30)
+        self.app.session_state['zdarzenie_doradcy']='edycja_kwalifikacji'
+        self.app.run(timeout=30)
+        self.assertEqual(len(dane.pobierz_wiadomosci(user)),len(historia))
+
+    def test_przycisk_priorytetu_zmienia_ustawienie_bez_llm(self):
+        user=self.login()
+        self.app.selectbox(key='wybor_priorytetu').set_value('Wyniki matury')
+        with patch('app.doradca.zapytaj_model') as model:
+            self.app.button(key='zastosuj_priorytet').click().run(timeout=30)
+            model.assert_not_called()
+        self.assertFalse(self.app.exception)
+        self.assertEqual(dane.pobierz_preferencje_czatu(user)['priorytet'],'wyniki')
+        self.assertEqual(dane.pobierz_wyniki(user),[])
+
     def setUp(self):
         self.folder=tempfile.TemporaryDirectory()
         self.env=patch.dict(os.environ,{"DATABASE_PATH":str(Path(self.folder.name)/"gui.db")})

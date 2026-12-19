@@ -24,3 +24,10 @@ __pycache__/
 .DS_Store
 Thumbs.db
 output/
+
+# Tokeny tuneli (tylko lokalnie)
+.secrets/
+
+# Tymczasowe pliki edytorów dokumentów
+~$*
+.~lock.*#

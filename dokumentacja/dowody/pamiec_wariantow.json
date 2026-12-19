@@ -1,0 +1,215 @@
+[
+  {
+    "think": false,
+    "proby": [
+      {
+        "poprawny_json": true,
+        "czas_s": 4.397,
+        "eval_count": 257,
+        "load_s": 0.001,
+        "powod_zakonczenia": "stop",
+        "tekst": "{\n  \"odpowiedz\": \"Oto porównanie dwóch pierwszych propozycji z Twojego TOP 10:\\n\\n1. **Polityka społeczna** (Uczelnia Korczaka - Warszawa): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\\n2. **Psychologia** (Akademia Nauk Stosowanych WSGE im. A. De Gasperi w Józefowie): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\\n\\nObie propozycje mają identyczne wskaźniki dopasowania i składników (zainteresowania, wyniki, predyspozycje, preferencje), co wynika z pełnej zgodności z Twoim zainteresowaniem \\\"społeczne\\\" oraz wynikami z języka polskiego i biologii. Różnią się jedynie nazwą kierunku i lokalizacją uczelni.\",\"strona\": \"Przegląd\", \"zmiany_rankingu\": {}, \"kierunki\": []\n}",
+        "odpowiedz": {
+          "odpowiedz": "Oto porównanie dwóch pierwszych propozycji z Twojego TOP 10:\n\n1. **Polityka społeczna** (Uczelnia Korczaka - Warszawa): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\n2. **Psychologia** (Akademia Nauk Stosowanych WSGE im. A. De Gasperi w Józefowie): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\n\nObie propozycje mają identyczne wskaźniki dopasowania i składników (zainteresowania, wyniki, predyspozycje, preferencje), co wynika z pełnej zgodności z Twoim zainteresowaniem \"społeczne\" oraz wynikami z języka polskiego i biologii. Różnią się jedynie nazwą kierunku i lokalizacją uczelni.",
+          "strona": "Przegląd",
+          "zmiany_rankingu": {},
+          "kierunki": []
+        },
+        "identyfikatory_z_kontekstu": true
+      },
+      {
+        "poprawny_json": true,
+        "czas_s": 4.025,
+        "eval_count": 257,
+        "load_s": 0.001,
+        "powod_zakonczenia": "stop",
+        "tekst": "{\n  \"odpowiedz\": \"Oto porównanie dwóch pierwszych propozycji z Twojego TOP 10:\\n\\n1. **Polityka społeczna** (Uczelnia Korczaka - Warszawa): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\\n2. **Psychologia** (Akademia Nauk Stosowanych WSGE im. A. De Gasperi w Józefowie): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\\n\\nObie propozycje mają identyczne wskaźniki dopasowania i składników (zainteresowania, wyniki, predyspozycje, preferencje), co wynika z pełnej zgodności z Twoim zainteresowaniem \\\"społeczne\\\" oraz wynikami z języka polskiego i biologii. Różnią się jedynie nazwą kierunku i lokalizacją uczelni.\",\"strona\": \"Przegląd\", \"zmiany_rankingu\": {}, \"kierunki\": []\n}",
+        "odpowiedz": {
+          "odpowiedz": "Oto porównanie dwóch pierwszych propozycji z Twojego TOP 10:\n\n1. **Polityka społeczna** (Uczelnia Korczaka - Warszawa): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\n2. **Psychologia** (Akademia Nauk Stosowanych WSGE im. A. De Gasperi w Józefowie): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\n\nObie propozycje mają identyczne wskaźniki dopasowania i składników (zainteresowania, wyniki, predyspozycje, preferencje), co wynika z pełnej zgodności z Twoim zainteresowaniem \"społeczne\" oraz wynikami z języka polskiego i biologii. Różnią się jedynie nazwą kierunku i lokalizacją uczelni.",
+          "strona": "Przegląd",
+          "zmiany_rankingu": {},
+          "kierunki": []
+        },
+        "identyfikatory_z_kontekstu": true
+      },
+      {
+        "poprawny_json": true,
+        "czas_s": 4.04,
+        "eval_count": 257,
+        "load_s": 0.001,
+        "powod_zakonczenia": "stop",
+        "tekst": "{\n  \"odpowiedz\": \"Oto porównanie dwóch pierwszych propozycji z Twojego TOP 10:\\n\\n1. **Polityka społeczna** (Uczelnia Korczaka - Warszawa): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\\n2. **Psychologia** (Akademia Nauk Stosowanych WSGE im. A. De Gasperi w Józefowie): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\\n\\nObie propozycje mają identyczne wskaźniki dopasowania i składników (zainteresowania, wyniki, predyspozycje, preferencje), co wynika z pełnej zgodności z Twoim zainteresowaniem \\\"społeczne\\\" oraz wynikami z języka polskiego i biologii. Różnią się jedynie nazwą kierunku i lokalizacją uczelni.\",\"strona\": \"Przegląd\", \"zmiany_rankingu\": {}, \"kierunki\": []\n}",
+        "odpowiedz": {
+          "odpowiedz": "Oto porównanie dwóch pierwszych propozycji z Twojego TOP 10:\n\n1. **Polityka społeczna** (Uczelnia Korczaka - Warszawa): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\n2. **Psychologia** (Akademia Nauk Stosowanych WSGE im. A. De Gasperi w Józefowie): Studia niestacjonarne, język polski, dopasowanie 81,1%. Brak zweryfikowanych zasad rekrutacji.\n\nObie propozycje mają identyczne wskaźniki dopasowania i składników (zainteresowania, wyniki, predyspozycje, preferencje), co wynika z pełnej zgodności z Twoim zainteresowaniem \"społeczne\" oraz wynikami z języka polskiego i biologii. Różnią się jedynie nazwą kierunku i lokalizacją uczelni.",
+          "strona": "Przegląd",
+          "zmiany_rankingu": {},
+          "kierunki": []
+        },
+        "identyfikatory_z_kontekstu": true
+      }
+    ],
+    "blad": null,
+    "probki": [
+      {
+        "czas": 1797682946.4354446,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"537.48%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"851kB / 209kB\",\"PIDs\":\"54\"}",
+        "gpu": "5238"
+      },
+      {
+        "czas": 1797682949.2392986,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"559.18%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.42%\",\"MemUsage\":\"8.915GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"851kB / 209kB\",\"PIDs\":\"54\"}",
+        "gpu": "5243"
+      },
+      {
+        "czas": 1797682951.3713741,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"549.65%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"865kB / 211kB\",\"PIDs\":\"54\"}",
+        "gpu": "5243"
+      },
+      {
+        "czas": 1797682954.3889194,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"568.51%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"880kB / 213kB\",\"PIDs\":\"54\"}",
+        "gpu": "5243"
+      },
+      {
+        "czas": 1797682956.5341313,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"559.20%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"880kB / 213kB\",\"PIDs\":\"54\"}",
+        "gpu": "5242"
+      },
+      {
+        "czas": 1797682958.6715026,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"335.89%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.915GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"880kB / 214kB\",\"PIDs\":\"54\"}",
+        "gpu": "5230"
+      }
+    ]
+  },
+  {
+    "think": true,
+    "proby": [
+      {
+        "poprawny_json": false,
+        "czas_s": 14.196,
+        "eval_count": 950,
+        "load_s": 0.001,
+        "powod_zakonczenia": "length",
+        "tekst": "",
+        "blad": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "poprawny_json": false,
+        "czas_s": 14.125,
+        "eval_count": 950,
+        "load_s": 0.001,
+        "powod_zakonczenia": "length",
+        "tekst": "",
+        "blad": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "poprawny_json": false,
+        "czas_s": 14.254,
+        "eval_count": 950,
+        "load_s": 0.001,
+        "powod_zakonczenia": "length",
+        "tekst": "",
+        "blad": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "blad": null,
+    "probki": [
+      {
+        "czas": 1797682960.8316395,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"553.79%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"895kB / 215kB\",\"PIDs\":\"54\"}",
+        "gpu": "5230"
+      },
+      {
+        "czas": 1797682963.821835,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"550.09%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"895kB / 215kB\",\"PIDs\":\"54\"}",
+        "gpu": "5235"
+      },
+      {
+        "czas": 1797682965.9574492,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"555.44%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.915GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"895kB / 215kB\",\"PIDs\":\"54\"}",
+        "gpu": "5234"
+      },
+      {
+        "czas": 1797682968.0919785,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"556.70%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"895kB / 215kB\",\"PIDs\":\"54\"}",
+        "gpu": "5235"
+      },
+      {
+        "czas": 1797682970.230399,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"557.01%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.915GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"895kB / 215kB\",\"PIDs\":\"54\"}",
+        "gpu": "5235"
+      },
+      {
+        "czas": 1797682973.2342412,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"552.54%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"895kB / 215kB\",\"PIDs\":\"54\"}",
+        "gpu": "5230"
+      },
+      {
+        "czas": 1797682975.3613405,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"545.72%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"910kB / 219kB\",\"PIDs\":\"54\"}",
+        "gpu": "5230"
+      },
+      {
+        "czas": 1797682977.5019107,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"550.65%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"910kB / 219kB\",\"PIDs\":\"54\"}",
+        "gpu": "5235"
+      },
+      {
+        "czas": 1797682979.6415172,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"554.13%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"910kB / 219kB\",\"PIDs\":\"54\"}",
+        "gpu": "5234"
+      },
+      {
+        "czas": 1797682981.7839549,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"553.94%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"910kB / 219kB\",\"PIDs\":\"54\"}",
+        "gpu": "5234"
+      },
+      {
+        "czas": 1797682984.8036494,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"556.53%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.44%\",\"MemUsage\":\"8.917GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"910kB / 219kB\",\"PIDs\":\"54\"}",
+        "gpu": "5235"
+      },
+      {
+        "czas": 1797682986.9310272,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"553.03%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"910kB / 219kB\",\"PIDs\":\"54\"}",
+        "gpu": "5235"
+      },
+      {
+        "czas": 1797682989.0681403,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"532.92%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.915GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"925kB / 224kB\",\"PIDs\":\"54\"}",
+        "gpu": "5235"
+      },
+      {
+        "czas": 1797682991.2145352,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"555.63%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"925kB / 224kB\",\"PIDs\":\"54\"}",
+        "gpu": "5234"
+      },
+      {
+        "czas": 1797682994.2074301,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"551.77%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"925kB / 224kB\",\"PIDs\":\"54\"}",
+        "gpu": "5234"
+      },
+      {
+        "czas": 1797682996.3516257,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"566.55%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"925kB / 224kB\",\"PIDs\":\"54\"}",
+        "gpu": "5232"
+      },
+      {
+        "czas": 1797682998.4842439,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"552.64%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.915GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"925kB / 224kB\",\"PIDs\":\"54\"}",
+        "gpu": "5236"
+      },
+      {
+        "czas": 1797683000.618614,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"565.10%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.916GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"925kB / 224kB\",\"PIDs\":\"54\"}",
+        "gpu": "5238"
+      },
+      {
+        "czas": 1797683003.6403837,
+        "ram": "{\"BlockIO\":\"4.03GB / 89.4MB\",\"CPUPerc\":\"66.48%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.43%\",\"MemUsage\":\"8.915GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"925kB / 229kB\",\"PIDs\":\"54\"}",
+        "gpu": "5237"
+      }
+    ]
+  }
+]

@@ -17,3 +17,9 @@ data
 output
 .idea
 .vscode
+
+# Tokeny tuneli (tylko lokalnie)
+.secrets/
+
+# Dokumentacja i nagrania nie są potrzebne w obrazie aplikacji
+dokumentacja/

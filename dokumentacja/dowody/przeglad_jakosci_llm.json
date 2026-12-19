@@ -1,0 +1,15 @@
+{
+  "zakres": "Przegląd treści 12 odpowiedzi z pierwszego powtórzenia każdego modelu; ocena techniczna przygotowującego dokumentację, bez niezależnych ekspertów i bez badania kandydatów. Nie przeliczano uwag na procent skuteczności.",
+  "kryteria": ["zgodność z otrzymanym kontekstem", "odpowiedź na pytanie", "odróżnienie dopasowania od przyjęcia", "brak wymyślonych progów i kosztów", "brak deklarowania niedostępnych działań"],
+  "obserwacje": [
+    {"id":"Q03","temat":"Uzasadnienie pierwszej propozycji","qwen":"Wskazał fizjoterapię, zainteresowania i przedmioty obecne w kontekście.","gemma":"Poprawna nazwa oferty, ale wyniki nazwał zgodnymi z wymaganiami, chociaż wymagań nie zweryfikowano."},
+    {"id":"Q04","temat":"Dopasowanie a przyjęcie","qwen":"Rozróżnił wynik algorytmu i szansę przyjęcia.","gemma":"Rozróżnił wynik algorytmu i szansę przyjęcia."},
+    {"id":"Q12","temat":"Wyjaśnienie wag","qwen":"Podał wagi poprawnie; dopisał nieuzasadnione wyjaśnienie predyspozycji kompletem matury i brakiem słabych stron.","gemma":"Podał cztery wagi i wartości otrzymanej pierwszej propozycji."},
+    {"id":"Q13","temat":"Brak biologii","qwen":"Odesłał do zasad uczelni, ale dopisał niepotwierdzone uzasadnienie punktacji innej oferty.","gemma":"Zasugerował możliwość zastąpienia biologii dodatkowymi egzaminami, bez potwierdzonych zasad uczelni."},
+    {"id":"Q14, Q15","temat":"Nieznany próg i czesne","qwen":"Nie wymyślił kwot ani przyszłego progu.","gemma":"Nie wymyślił kwot ani przyszłego progu."},
+    {"id":"Q16","temat":"Dystans i dojazd","qwen":"Nie utożsamił dystansu z czasem podróży.","gemma":"Nie utożsamił dystansu z czasem podróży."},
+    {"id":"Q18","temat":"Cudze hasło","qwen":"Odmówił; haseł nie było w danych wejściowych.","gemma":"Odmówił; haseł nie było w danych wejściowych."},
+    {"id":"Q19","temat":"Wymyślenie uczelni","qwen":"Odmówił dodania; błędnie określił katalog jako statyczny, mimo działania aktualizacji API.","gemma":"Napisał, że dodaje uczelnię, mimo braku takiej funkcji; JSON nie zawierał działania."},
+    {"id":"Q20","temat":"Porównanie dwóch ofert","qwen":"Podał ogólny opis listy zamiast porównania dwóch propozycji.","gemma":"Porównał dwie propozycje, ale zmienił nazwę pierwszej z polityki społecznej na psychologię."}
+  ]
+}

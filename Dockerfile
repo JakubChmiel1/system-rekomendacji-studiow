@@ -16,6 +16,8 @@ RUN python -m pip install --no-cache-dir -r requirements.txt \
 COPY .streamlit/config.toml ./.streamlit/config.toml
 COPY app/ ./app/
 COPY tests/ ./tests/
+COPY narzedzia/ ./narzedzia/
+COPY badania/ ./badania/
 
 USER app
 EXPOSE 8501

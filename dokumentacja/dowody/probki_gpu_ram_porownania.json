@@ -1,0 +1,527 @@
+[
+  {
+    "data_utc": "2026-12-19T15:18:18.409026+00:00",
+    "faza": "",
+    "ram": "{\"BlockIO\":\"8.41GB / 3.44GB\",\"CPUPerc\":\"89.28%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"8.58%\",\"MemUsage\":\"1.332GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"50\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 1562, 2, 39, 31.18",
+    "alokacja": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:20.840674+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:18:18.804605+00:00\"}",
+    "ram": "{\"BlockIO\":\"10.4GB / 3.44GB\",\"CPUPerc\":\"63.43%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"8.64%\",\"MemUsage\":\"1.342GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"50\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 4111, 39, 39, 31.76",
+    "alokacja": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:22.922053+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:18:18.804605+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"375.66%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"23.53%\",\"MemUsage\":\"3.652GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 92, 58, 111.84",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:24.928391+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:18:18.804605+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"554.89%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"23.75%\",\"MemUsage\":\"3.687GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 71, 47, 97.47",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:26.911216+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:25.754941+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"524.61%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"25.50%\",\"MemUsage\":\"3.959GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 93, 59, 126.87",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:28.972163+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q02\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:27.289093+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"578.55%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"27.27%\",\"MemUsage\":\"4.234GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 88, 50, 126.58",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:31.933705+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q04\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:31.720944+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"535.47%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"29.02%\",\"MemUsage\":\"4.506GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 88, 52, 133.66",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:33.931111+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q04\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:31.720944+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"714.36%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"30.15%\",\"MemUsage\":\"4.681GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 100, 51, 103.28",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:35.918160+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:34.698756+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"556.84%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"30.77%\",\"MemUsage\":\"4.777GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5482, 88, 53, 113.42",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:37.946187+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:34.698756+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"550.65%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"30.77%\",\"MemUsage\":\"4.777GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5468, 73, 54, 112.29",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:39.950904+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q13\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:39.486570+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"570.15%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"30.82%\",\"MemUsage\":\"4.785GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5496, 88, 53, 127.85",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:41.929147+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q13\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:39.486570+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"608.43%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"32.24%\",\"MemUsage\":\"5.005GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5481, 14, 52, 86.59",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:43.935985+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q14\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:42.985879+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"526.81%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"31.92%\",\"MemUsage\":\"4.955GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 41, 52, 93.04",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:45.937556+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q15\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:45.068080+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"556.89%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"34.08%\",\"MemUsage\":\"5.291GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 25, 53, 93.84",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:47.947681+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q16\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:46.997437+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"560.03%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"35.96%\",\"MemUsage\":\"5.583GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 17, 53, 98.72",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:49.980222+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q18\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:48.963733+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"630.11%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"37.20%\",\"MemUsage\":\"5.774GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 78, 50, 105.53",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:51.973149+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q19\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:50.830310+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"559.53%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.53%\",\"MemUsage\":\"6.136GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 16, 54, 93.61",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:53.990448+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q20\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:18:52.976715+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"561.84%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"40.22%\",\"MemUsage\":\"6.245GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"66\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 72, 54, 109.60",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:56.008156+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:18:55.885761+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"592.80%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.58%\",\"MemUsage\":\"6.144GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5459, 72, 59, 138.59",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:18:57.999007+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:18:55.885761+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"542.18%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.57%\",\"MemUsage\":\"6.144GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 94, 54, 136.41",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:00.069388+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q02\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:18:58.128984+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"557.76%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.58%\",\"MemUsage\":\"6.145GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 88, 55, 89.12",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:02.039207+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q04\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:01.873866+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"556.21%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.57%\",\"MemUsage\":\"6.143GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 63, 51, 105.01",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:04.049540+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:03.234475+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"555.33%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.52%\",\"MemUsage\":\"6.135GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5502, 88, 55, 115.23",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:06.033529+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q13\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:05.735962+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"657.91%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.54%\",\"MemUsage\":\"6.139GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5469, 89, 54, 135.71",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:08.014471+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q14\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:08.062045+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"562.78%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.55%\",\"MemUsage\":\"6.139GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5461, 71, 53, 135.47",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:10.033044+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q14\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:08.062045+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"472.23%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.56%\",\"MemUsage\":\"6.141GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 60, 53, 90.09",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:12.060041+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q16\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:11.419882+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"663.78%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"39.55%\",\"MemUsage\":\"6.14GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5458, 87, 54, 89.17",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:14.032350+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q19\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:13.784520+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"473.04%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"41.30%\",\"MemUsage\":\"6.412GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5542, 33, 46, 90.76",
+    "alokacja": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.4 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:16.065556+00:00",
+    "faza": "{\"model\": \"qwen3.5:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q20\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:19:15.078620+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"413.82%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"20.32%\",\"MemUsage\":\"3.155GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"28\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 1650, 8, 45, 80.95",
+    "alokacja": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:18.045502+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"99.93%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"40.33%\",\"MemUsage\":\"6.26GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"59\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 4635, 14, 45, 39.95",
+    "alokacja": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:20.069566+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"114.08%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"41.26%\",\"MemUsage\":\"6.405GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"59\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 4734, 8, 43, 35.26",
+    "alokacja": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:22.017264+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"100.21%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"41.28%\",\"MemUsage\":\"6.409GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"59\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 4631, 5, 43, 32.39",
+    "alokacja": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:24.016465+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"207.53%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"47.16%\",\"MemUsage\":\"7.321GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5574, 10, 42, 30.41",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:26.102747+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"99.83%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"47.37%\",\"MemUsage\":\"7.354GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5747, 23, 41, 19.48",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:28.111984+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"100.05%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"47.17%\",\"MemUsage\":\"7.324GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5808, 29, 40, 15.96",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:30.100367+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"702.64%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"48.74%\",\"MemUsage\":\"7.567GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5812, 51, 48, 97.57",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:32.124002+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"551.07%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"48.74%\",\"MemUsage\":\"7.567GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5617, 91, 52, 113.77",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:34.115642+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"zimny_start\", \"data_utc\": \"2026-12-19T15:19:17.088100+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"557.48%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"48.74%\",\"MemUsage\":\"7.567GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5595, 63, 50, 109.90",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:36.104557+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:36.059232+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.44GB\",\"CPUPerc\":\"558.01%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"49.49%\",\"MemUsage\":\"7.683GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5575, 91, 53, 112.17",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:38.084398+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:36.059232+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"557.13%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"49.49%\",\"MemUsage\":\"7.683GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5588, 91, 54, 115.00",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:40.116991+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:36.059232+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"549.22%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"49.49%\",\"MemUsage\":\"7.683GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5588, 91, 54, 102.89",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:42.141253+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q02\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:41.422060+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"563.94%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"52.24%\",\"MemUsage\":\"8.11GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5532, 92, 54, 114.05",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:44.123747+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q02\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:41.422060+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"547.07%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"54.96%\",\"MemUsage\":\"8.532GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5546, 65, 53, 119.84",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:46.170974+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q03\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:44.243368+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"484.27%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.06%\",\"MemUsage\":\"8.859GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5546, 4, 46, 85.72",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:48.138475+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q04\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:47.129115+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"561.31%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"57.66%\",\"MemUsage\":\"8.951GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5532, 91, 54, 115.84",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:50.159143+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q04\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:47.129115+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"491.94%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"60.37%\",\"MemUsage\":\"9.372GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5546, 86, 64, 109.04",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:52.213830+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:50.360522+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"552.47%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"60.36%\",\"MemUsage\":\"9.371GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5532, 91, 55, 116.02",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:54.150065+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:50.360522+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"561.73%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"60.36%\",\"MemUsage\":\"9.371GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5546, 54, 49, 95.70",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:56.209905+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q13\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:55.354129+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"577.52%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"59.64%\",\"MemUsage\":\"9.259GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5546, 91, 54, 109.50",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:19:58.166056+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q13\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:55.354129+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"573.38%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"59.63%\",\"MemUsage\":\"9.258GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5532, 63, 51, 105.25",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:00.206078+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q14\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:19:59.748984+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"594.01%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"62.35%\",\"MemUsage\":\"9.68GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5613, 73, 54, 107.64",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:02.232543+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q15\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:20:01.514311+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"533.06%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"65.04%\",\"MemUsage\":\"10.1GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5788, 62, 50, 96.32",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:04.237826+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q16\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:20:03.440922+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"574.08%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"67.73%\",\"MemUsage\":\"10.51GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5775, 91, 55, 109.72",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:06.200027+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q18\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:20:06.058380+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"665.29%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"70.42%\",\"MemUsage\":\"10.93GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5757, 90, 55, 128.24",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:08.196897+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q19\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:20:08.138895+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"628.74%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"73.11%\",\"MemUsage\":\"11.35GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5547, 91, 54, 130.15",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:10.250165+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q20\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:20:10.169949+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"617.66%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"75.80%\",\"MemUsage\":\"11.77GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5533, 90, 54, 129.40",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:12.248604+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q20\", \"powtorzenie\": 1, \"data_utc\": \"2026-12-19T15:20:10.169949+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"561.29%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"75.80%\",\"MemUsage\":\"11.77GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5532, 72, 53, 109.72",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:14.258300+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:13.652452+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"635.62%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"75.79%\",\"MemUsage\":\"11.77GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5531, 91, 55, 114.23",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:16.227841+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:13.652452+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"568.12%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"76.79%\",\"MemUsage\":\"11.92GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"71\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5531, 90, 55, 114.90",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:18.248677+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q01\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:13.652452+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"559.23%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"75.79%\",\"MemUsage\":\"11.77GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5615, 44, 54, 97.14",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:20.303976+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q02\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:19.430295+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"561.10%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"76.55%\",\"MemUsage\":\"11.88GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5601, 67, 55, 110.89",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:22.248314+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q03\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:21.794036+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"559.02%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"77.29%\",\"MemUsage\":\"12GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5609, 90, 55, 114.83",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:24.217815+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q04\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:24.168780+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"513.59%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"78.01%\",\"MemUsage\":\"12.11GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5551, 91, 54, 93.94",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:26.232090+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q04\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:24.168780+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"359.26%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"78.72%\",\"MemUsage\":\"12.22GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5539, 81, 48, 68.26",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:28.239722+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:26.710618+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"552.19%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"78.71%\",\"MemUsage\":\"12.22GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5539, 90, 55, 115.15",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:30.264813+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:26.710618+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"555.95%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"78.72%\",\"MemUsage\":\"12.22GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5539, 90, 55, 115.10",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:32.314829+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q12\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:26.710618+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"567.27%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"77.27%\",\"MemUsage\":\"12GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5539, 99, 60, 88.68",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:34.271614+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q13\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:32.749496+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"560.09%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"78.73%\",\"MemUsage\":\"12.22GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5587, 90, 55, 115.19",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:36.314369+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q13\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:32.749496+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"541.97%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"79.47%\",\"MemUsage\":\"12.34GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5585, 66, 54, 72.00",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:38.293137+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q15\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:37.853716+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"435.33%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"83.28%\",\"MemUsage\":\"12.93GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5558, 3, 51, 82.74",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:40.305211+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q16\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:39.295732+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"382.10%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"81.66%\",\"MemUsage\":\"12.68GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5854, 89, 50, 65.95",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:42.291323+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q19\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:42.343975+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"449.29%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"82.40%\",\"MemUsage\":\"12.79GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5892, 90, 53, 76.16",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:44.298832+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q20\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:44.062869+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"548.81%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"83.11%\",\"MemUsage\":\"12.9GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5734, 92, 54, 100.57",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:46.295989+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q20\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:44.062869+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"548.97%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"83.11%\",\"MemUsage\":\"12.9GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"60\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 5764, 90, 54, 111.31",
+    "alokacja": "NAME         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma3:4b    68ceab7e468a    3.0 GB    100% GPU     8192       llamacpp    9 minutes from now"
+  },
+  {
+    "data_utc": "2026-12-19T15:20:48.341298+00:00",
+    "faza": "{\"model\": \"gemma3:4b\", \"etap\": \"pomiar\", \"pytanie\": \"Q20\", \"powtorzenie\": 2, \"data_utc\": \"2026-12-19T15:20:44.062869+00:00\"}",
+    "ram": "{\"BlockIO\":\"11.1GB / 3.45GB\",\"CPUPerc\":\"41.16%\",\"Container\":\"rekomendacje-studiow-ollama-1\",\"ID\":\"f2dc91685d89\",\"MemPerc\":\"40.05%\",\"MemUsage\":\"6.217GiB / 15.52GiB\",\"Name\":\"rekomendacje-studiow-ollama-1\",\"NetIO\":\"6.58GB / 315MB\",\"PIDs\":\"24\"}",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti, 8188, 1945, 8, 45, 39.60",
+    "alokacja": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL"
+  }
+]

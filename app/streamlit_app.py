@@ -8,6 +8,8 @@ from app import dane, widoki
 from app.database import initialize_database, polaczenie, sciezka_bazy
 from app.doradca import odpowiedz_doradcy
 from app.konta import pobierz_konto
+from app.podpowiedzi import przygotuj_podpowiedz, brakujace_dane
+from app.aktywnosc import monitoruj_bezczynnosc
 from app.mapa import pokaz_mape
 from app.rekomendacje import filtruj, pobierz_oferty, policz_dopasowanie, top_kierunki
 from app.ustawienia import OBSZARY, STRONY
@@ -27,10 +29,20 @@ def wyloguj():
     st.session_state.clear()
 
 
-def okno_doradcy(konto,ranking,oferty,strona):
+def okno_doradcy(konto,ranking,oferty,strona,braki):
     with st.container(key="doradca"):
         st.markdown('<div class="advisor-head"><div class="advisor-icon">✦</div><div><strong>Twój doradca</strong><small>Pomoc w wyborze i nawigacji</small></div></div>',unsafe_allow_html=True)
         st.caption("Uwzględniam Twoje wyniki i ankietę. Możesz doprecyzować, czego szukasz.")
+        st.toggle("Podpowiedzi podczas pracy",value=True,key="aktywne_podpowiedzi",
+                  help="Krótkie wskazówki aplikacji. Możesz je wyłączyć; zwykły czat pozostanie dostępny.")
+        with st.expander("Ustawienia podpowiedzi"):
+            st.toggle("Przypomnienie po 5 min bezczynności",value=True,key="przypominaj_o_bezczynnosci",
+                      disabled=not st.session_state.get("aktywne_podpowiedzi",True))
+            st.caption("Jedno przypomnienie na sesję. Pisanie, ruch myszy, kliknięcia i przewijanie odkładają je w czasie. Ukryta karta nie wysyła przypomnienia.")
+        monitoruj_bezczynnosc(konto["id"])
+        pomoc = przygotuj_podpowiedz(st.session_state,konto["id"],strona,braki=braki)
+        if pomoc:
+            dane.zapisz_wiadomosc(konto["id"],"asystent",pomoc)
         historia = dane.pobierz_wiadomosci(konto["id"],20)
         with st.container(height=430,border=False):
             if not historia:
@@ -43,6 +55,15 @@ def okno_doradcy(konto,ranking,oferty,strona):
             for wiadomosc in historia:
                 with st.chat_message("user" if wiadomosc["rola"]=="uzytkownik" else "assistant",avatar="👤" if wiadomosc["rola"]=="uzytkownik" else "🎓"):
                     st.markdown(wiadomosc["tresc"])
+        if strona == "Mój profil":
+            if st.button("Jak wpisać maturę?",key="pomoc_matura",width="stretch"):
+                st.session_state["pytanie_doradcy"] = "Jak wpisać wyniki matury?"
+        if st.button("Jak liczysz dopasowanie?",key="pomoc_wynik",width="stretch"):
+            st.session_state["pytanie_doradcy"] = "Jak liczysz dopasowanie?"
+        with st.expander("Co ma mieć większą wagę w rankingu?"):
+            priorytet = st.selectbox("Priorytet",["Zrównoważony","Wyniki matury","Zainteresowania","Odległość"],key="wybor_priorytetu")
+            if st.button("Zastosuj priorytet",key="zastosuj_priorytet",width="stretch"):
+                st.session_state["pytanie_doradcy"] = "Ustaw priorytet rankingu: " + priorytet
         pytanie = st.chat_input("Zapytaj o kierunek lub swoje wyniki…",max_chars=2000,key="wiadomosc_doradcy")
         pytanie = pytanie or st.session_state.pop("pytanie_doradcy",None)
         if pytanie:
@@ -141,4 +162,4 @@ with glowna:
         if niedostepne: st.caption(f"{niedostepne} zapisanych wariantów jest poza aktualnym katalogiem lub preferencjami rozmowy. Wpisy pozostają zapisane na koncie.")
 with czat:
     ranking = top_kierunki(filtruj(ocenione,st.session_state.get("filtry_katalogu",{})))
-    okno_doradcy(konto,ranking,ocenione,strona)
+    okno_doradcy(konto,ranking,ocenione,strona,brakujace_dane(profil,wyniki,ankieta))

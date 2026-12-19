@@ -1,0 +1,72 @@
+test_administrator_rejestracja_i_logowanie (test_baza.TestBazy.test_administrator_rejestracja_i_logowanie) ... ok
+test_blad_danych_wycofuje_caly_import (test_baza.TestBazy.test_blad_danych_wycofuje_caly_import) ... ok
+test_import_zachowuje_ulubione_opisy_i_kryteria (test_baza.TestBazy.test_import_zachowuje_ulubione_opisy_i_kryteria) ... ok
+test_migracja_poprzedniej_bazy_zachowuje_dane (test_baza.TestBazy.test_migracja_poprzedniej_bazy_zachowuje_dane) ... ok
+test_niedostepne_api_nie_zmienia_katalogu (test_baza.TestBazy.test_niedostepne_api_nie_zmienia_katalogu) ... ok
+test_ograniczenia_wynikow_i_klucze_obce (test_baza.TestBazy.test_ograniczenia_wynikow_i_klucze_obce) ... ok
+test_paginacja_tokenow_i_obydwa_poziomy_studiow (test_baza.TestBazy.test_paginacja_tokenow_i_obydwa_poziomy_studiow) ... ok
+test_start_bez_internetu_i_ponowna_inicjalizacja (test_baza.TestBazy.test_start_bez_internetu_i_ponowna_inicjalizacja) ... ok
+test_jawny_priorytet_zmienia_wagi_i_zachowuje_obszary (test_doradca_kontrola.TestKontroliDoradcy.test_jawny_priorytet_zmienia_wagi_i_zachowuje_obszary) ... ok
+test_konkretne_polecenia_nie_kopiuja_ankiety (test_doradca_kontrola.TestKontroliDoradcy.test_konkretne_polecenia_nie_kopiuja_ankiety) ... ok
+test_prosba_o_edycje_ocen_kieruje_do_formularza (test_doradca_kontrola.TestKontroliDoradcy.test_prosba_o_edycje_ocen_kieruje_do_formularza) ... ok
+test_pytanie_nie_zapisuje_samowolnych_zmian_modelu (test_doradca_kontrola.TestKontroliDoradcy.test_pytanie_nie_zapisuje_samowolnych_zmian_modelu) ... ok
+test_bez_konta_demo_nic_nie_zmieniamy (test_hosting.TestHostingu.test_bez_konta_demo_nic_nie_zmieniamy) ... ok
+test_lokalne_odzyskanie_dostepu_wymaga_mocnego_hasla (test_hosting.TestHostingu.test_lokalne_odzyskanie_dostepu_wymaga_mocnego_hasla) ... ok
+test_nie_wylaczamy_konta_z_wlasnym_haslem (test_hosting.TestHostingu.test_nie_wylaczamy_konta_z_wlasnym_haslem) ... ok
+test_wylaczamy_tylko_slabe_logowanie_i_zachowujemy_dane (test_hosting.TestHostingu.test_wylaczamy_tylko_slabe_logowanie_i_zachowujemy_dane) ... ok
+test_ankieta_ponowny_zapis_profil_i_ulubione (test_panel_importu.TestInterfejsu.test_ankieta_ponowny_zapis_profil_i_ulubione) ... 2026-12-19 12:17:35.751 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_brak_panelu_recznego_importu_i_automatycznego_pobierania_przy_odswiezaniu (test_panel_importu.TestInterfejsu.test_brak_panelu_recznego_importu_i_automatycznego_pobierania_przy_odswiezaniu) ... 2026-12-19 12:17:37.293 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-19 12:17:37.650 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-19 12:17:37.650 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-19 12:17:37.650 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_podpowiedz_po_zmianie_i_wylaczenie_pomocy (test_panel_importu.TestInterfejsu.test_podpowiedz_po_zmianie_i_wylaczenie_pomocy) ... 2026-12-19 12:17:38.042 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-19 12:17:38.408 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-19 12:17:38.490 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_przycisk_priorytetu_zmienia_ustawienie_bez_llm (test_panel_importu.TestInterfejsu.test_przycisk_priorytetu_zmienia_ustawienie_bez_llm) ... 2026-12-19 12:17:38.826 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_rejestracja_walidacja_i_konto_kandydata (test_panel_importu.TestInterfejsu.test_rejestracja_walidacja_i_konto_kandydata) ... 2026-12-19 12:17:39.592 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_walidacja_logowania_wszystkie_strony_i_wylogowanie (test_panel_importu.TestInterfejsu.test_walidacja_logowania_wszystkie_strony_i_wylogowanie) ... 2026-12-19 12:17:40.287 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_awaria_drugiego_api_nie_zapisuje_niczego (test_pelny_import.TestPelnegoImportu.test_awaria_drugiego_api_nie_zapisuje_niczego) ... ok
+test_blad_zapisu_wycofuje_obydwa_zrodla (test_pelny_import.TestPelnegoImportu.test_blad_zapisu_wycofuje_obydwa_zrodla) ... ok
+test_import_bez_logowania_jest_zablokowany (test_pelny_import.TestPelnegoImportu.test_import_bez_logowania_jest_zablokowany) ... ok
+test_kandydat_nie_moze_uruchomic_pobierania (test_pelny_import.TestPelnegoImportu.test_kandydat_nie_moze_uruchomic_pobierania) ... ok
+test_migracja_wersji_1_zachowuje_konto_i_ulubione (test_pelny_import.TestPelnegoImportu.test_migracja_wersji_1_zachowuje_konto_i_ulubione) ... ok
+test_nakladka_stron_obejmuje_rekordy_o_tym_samym_czasie (test_pelny_import.TestPelnegoImportu.test_nakladka_stron_obejmuje_rekordy_o_tym_samym_czasie) ... ok
+test_niepelne_lub_zapetlone_strony_sa_bledem (test_pelny_import.TestPelnegoImportu.test_niepelne_lub_zapetlone_strony_sa_bledem) ... ok
+test_ponowny_import_nie_duplikuje_i_zachowuje_ulubione (test_pelny_import.TestPelnegoImportu.test_ponowny_import_nie_duplikuje_i_zachowuje_ulubione) ... ok
+test_wszystkie_strony_i_pelne_rekordy_json_bez_filtrow (test_pelny_import.TestPelnegoImportu.test_wszystkie_strony_i_pelne_rekordy_json_bez_filtrow) ... ok
+test_edycja_kolejka_odstep_i_zapis (test_podpowiedzi.TestPodpowiedzi.test_edycja_kolejka_odstep_i_zapis) ... ok
+test_pierwsze_wejscie_i_brak_spamu_po_rerun (test_podpowiedzi.TestPodpowiedzi.test_pierwsze_wejscie_i_brak_spamu_po_rerun) ... ok
+test_priorytet_tylko_jednoznaczne_polecenia (test_podpowiedzi.TestPodpowiedzi.test_priorytet_tylko_jednoznaczne_polecenia) ... ok
+test_wylaczenie_usuwanie_kolejki (test_podpowiedzi.TestPodpowiedzi.test_wylaczenie_usuwanie_kolejki) ... ok
+test_admin_demo_haslo_i_brak_resetowania_przy_starcie (test_profil_i_ranking.TestProfiluIRankingu.test_admin_demo_haslo_i_brak_resetowania_przy_starcie) ... ok
+test_brak_biologii_nie_jest_automatyczna_odmowa (test_profil_i_ranking.TestProfiluIRankingu.test_brak_biologii_nie_jest_automatyczna_odmowa) ... ok
+test_czat_zmienia_tylko_preferencje_wlasnego_konta (test_profil_i_ranking.TestProfiluIRankingu.test_czat_zmienia_tylko_preferencje_wlasnego_konta) ... ok
+test_migracja_wersji_2_zachowuje_profile (test_profil_i_ranking.TestProfiluIRankingu.test_migracja_wersji_2_zachowuje_profile) ... ok
+test_odleglosc_i_filtry (test_profil_i_ranking.TestProfiluIRankingu.test_odleglosc_i_filtry) ... ok
+test_ponowne_wypelnienie_ankiety_zapisuje_najnowsza_wersje (test_profil_i_ranking.TestProfiluIRankingu.test_ponowne_wypelnienie_ankiety_zapisuje_najnowsza_wersje) ... ok
+test_potwierdzone_wymagania_alternatywy_i_komplet_matury (test_profil_i_ranking.TestProfiluIRankingu.test_potwierdzone_wymagania_alternatywy_i_komplet_matury) ... ok
+test_preferencje_modelu_maja_ograniczone_pola (test_profil_i_ranking.TestProfiluIRankingu.test_preferencje_modelu_maja_ograniczone_pola) ... ok
+test_ranking_top10_dedup_i_reakcja_na_zainteresowania (test_profil_i_ranking.TestProfiluIRankingu.test_ranking_top10_dedup_i_reakcja_na_zainteresowania) ... ok
+test_szybka_nawigacja_nie_wymaga_modelu (test_profil_i_ranking.TestProfiluIRankingu.test_szybka_nawigacja_nie_wymaga_modelu) ... ok
+test_walidacja_email_hasla_i_blokada_prob (test_profil_i_ranking.TestProfiluIRankingu.test_walidacja_email_hasla_i_blokada_prob) ... ok
+test_zapis_wynikow_jest_atomowy_i_odizolowany (test_profil_i_ranking.TestProfiluIRankingu.test_zapis_wynikow_jest_atomowy_i_odizolowany) ... ok
+test_aktualizacja_dopiero_po_przekroczeniu_24_godzin (test_synchronizacja.TestSynchronizacji.test_aktualizacja_dopiero_po_przekroczeniu_24_godzin) ... ok
+test_blad_zachowuje_date_katalog_i_odstep_ponowien (test_synchronizacja.TestSynchronizacji.test_blad_zachowuje_date_katalog_i_odstep_ponowien) ... WARNING:root:Nieudany import; kolejna proba za 15 minut: API niedostepne
+ok
+test_historie_importu_odczytujemy_w_utc (test_synchronizacja.TestSynchronizacji.test_historie_importu_odczytujemy_w_utc) ... ok
+test_pierwsza_rejestracja_nie_wymaga_admina (test_synchronizacja.TestSynchronizacji.test_pierwsza_rejestracja_nie_wymaga_admina) ... ok
+test_rownolegly_przebieg_nie_dubluje_pobierania (test_synchronizacja.TestSynchronizacji.test_rownolegly_przebieg_nie_dubluje_pobierania) ... ok
+test_stary_katalog_pobierany_raz_i_bez_konta (test_synchronizacja.TestSynchronizacji.test_stary_katalog_pobierany_raz_i_bez_konta) ... ok
+test_wygasla_blokada_nie_blokuje_po_restarcie (test_synchronizacja.TestSynchronizacji.test_wygasla_blokada_nie_blokuje_po_restarcie) ... ok
+test_zestaw_startowy_nie_zastepuje_pelnego_importu (test_synchronizacja.TestSynchronizacji.test_zestaw_startowy_nie_zastepuje_pelnego_importu) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 27.698s
+
+OK

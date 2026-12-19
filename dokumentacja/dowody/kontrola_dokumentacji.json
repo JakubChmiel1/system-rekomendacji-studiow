@@ -1,0 +1,20 @@
+{
+  "strony": 28,
+  "linki_mp4_docx": [
+    "nagrania/01_rejestracja_i_logowanie.mp4",
+    "nagrania/02_profil_matura_i_kwalifikacje.mp4",
+    "nagrania/03_ankieta_i_ponowny_zapis.mp4",
+    "nagrania/04_ranking_i_zmiana_priorytetu.mp4",
+    "nagrania/05_katalog_mapa_i_ulubione.mp4",
+    "nagrania/06_rozmowa_z_doradca.mp4",
+    "nagrania/07_przypomnienie_o_bezczynnosci.mp4"
+  ],
+  "linki_mp4_pdf": 7,
+  "ostatnia_strona_rozmiar_pt": [
+    0,
+    0,
+    841.889764,
+    1190.55118
+  ],
+  "weryfikacja": "Zgodność wyników, 7 istniejących filmów, względne odnośniki i render każdej strony."
+}

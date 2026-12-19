@@ -1,0 +1,37 @@
+services:
+  app:
+    networks: [default, public_front]
+    restart: unless-stopped
+
+  ollama:
+    restart: unless-stopped
+
+  hosting-przygotowanie:
+    build: .
+    image: rekomendacje-studiow-app
+    command: ["python", "-m", "app.hosting"]
+    volumes:
+      - sqlite_data:/data
+    depends_on:
+      app:
+        condition: service_healthy
+    restart: "no"
+    healthcheck:
+      disable: true
+
+  tunel:
+    image: ngrok/ngrok@sha256:ff3b5c3674432d14a786349908b7bdf28ee56c25662637afcbe7180d471993ef
+    command: ["http", "http://app:8501", "--url", "${NGROK_URL:-https://}", "--config", "/run/secrets/ngrok_config"]
+    networks: [public_front]
+    secrets: [ngrok_config]
+    depends_on:
+      hosting-przygotowanie:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+networks:
+  public_front:
+
+secrets:
+  ngrok_config:
+    file: ./.secrets/ngrok.yml

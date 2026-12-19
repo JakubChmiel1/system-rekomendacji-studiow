@@ -6,8 +6,25 @@ import secrets
 import sqlite3
 import re
 import time
+import unicodedata
 
 from app.database import polaczenie
+
+WYMAGANIA_HASLA = "Od 12 do 256 znaków, w tym mała litera, duża litera, cyfra (0–9) i znak specjalny, np. !, @ lub #."
+
+
+def waliduj_haslo(haslo: str) -> None:
+    if not isinstance(haslo, str) or not 12 <= len(haslo) <= 256:
+        raise ValueError("Hasło musi mieć od 12 do 256 znaków.")
+    warunki = [
+        (any(c.isalpha() and c.islower() for c in haslo), "małą literę"),
+        (any(c.isalpha() and c.isupper() for c in haslo), "dużą literę"),
+        (any(c in "0123456789" for c in haslo), "cyfrę (0–9)"),
+        (any(unicodedata.category(c).startswith(("P", "S")) for c in haslo), "znak specjalny, np. !, @ lub #"),
+    ]
+    brakujace = [opis for spelniony, opis in warunki if not spelniony]
+    if brakujace:
+        raise ValueError("Hasło musi zawierać: " + ", ".join(brakujace) + ".")
 
 
 def skrot_hasla(haslo: str) -> str:
@@ -36,8 +53,7 @@ def utworz_konto(email: str, haslo: str, *, pierwszy_administrator: bool = False
     email = email.strip().lower()
     if len(email) > 254 or not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@.]{2,}", email):
         raise ValueError("Podaj poprawny adres e-mail.")
-    if not 12 <= len(haslo) <= 256:
-        raise ValueError("Haslo musi miec od 12 do 256 znakow.")
+    waliduj_haslo(haslo)
     zapisany_skrot = skrot_hasla(haslo)
     with polaczenie() as baza:
         baza.execute("BEGIN IMMEDIATE")

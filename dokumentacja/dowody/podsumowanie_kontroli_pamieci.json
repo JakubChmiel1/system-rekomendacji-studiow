@@ -1,0 +1,18 @@
+[
+  {
+    "model": "qwen3.5:4b",
+    "ram_max_gib": 1.812,
+    "vram_karta_max_mib": 5456.0,
+    "vram_model_mib": 3209.029998779297,
+    "gpu_util_max": 100.0,
+    "probki": 31
+  },
+  {
+    "model": "gemma3:4b",
+    "ram_max_gib": 2.106,
+    "vram_karta_max_mib": 5495.0,
+    "vram_model_mib": 2901.479998588562,
+    "gpu_util_max": 91.0,
+    "probki": 29
+  }
+]
