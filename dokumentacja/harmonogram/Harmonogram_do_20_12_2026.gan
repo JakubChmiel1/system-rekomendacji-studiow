@@ -1,8 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <project name="Kierunek. - zakończenie projektu 20.12.2026" company="Szponciciele" webLink="" view-date="2026-10-05" view-index="0" gantt-divider-location="1111" resource-divider-location="380" version="3.3.3330" locale="pl_PL">
-  <description>Termin zakończenia i oddania: 20.12.2026. Prace końcowe zaplanowano do 18.12.2026; 20.12 to kamień milowy bez nakładu pracy. Nakład całego planu: 52 h. T15: 4 h, T16: 4 h, T17: 3 h, T19: 2 h, T20: 2 h. Pięć osób, dostępność do 6 h tygodniowo na osobę. Zachowano identyfikatory, kolory, zależności i wykonawców oryginału. Nieprzeliczone kolory są zachowanymi oznaczeniami planu odniesienia; aktualną ścieżkę krytyczną wyznacza program. Daty w diagramie oznaczają harmonogram, nie potwierdzenie wykonania w przeszłości. Sprawdzenia końcowe przeprowadzono 19.12.2026. Zakres techniczny zakończony: testy, ocena wariantów modelu, poprawki, interaktywny czat i dokumentacja. Wykonanie 100% oznacza gotowość techniczną, nie formalny odbiór przez prowadzącego. Pierwotne pliki pozostają bez zmian.
-
-LEGENDA DIAGRAMU
+  <description>LEGENDA DIAGRAMU
 Czerwone paski: zachowane oznaczenie zadań krytycznych w planie odniesienia; aktualną ścieżkę wyznacza program.
 Niebieskie paski: zachowane oznaczenie pozostałych zadań planu odniesienia; zapas zależy od aktualnych dat.
 Żółte paski: jawne rezerwy na poprawki; mogą należeć do ścieżki krytycznej.

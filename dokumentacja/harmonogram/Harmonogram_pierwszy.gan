@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Kierunek. - harmonogram bazowy (propozycja)" company="Szponciciele" webLink="" view-date="2026-10-05" view-index="0" gantt-divider-location="876" resource-divider-location="380" version="3.3.3330" locale="pl_PL">
+    <description><![CDATA[Plan roboczy, nie raport wykonania. Start 13.10.2026 przyjęto z daty karty. Dostępność potwierdzona: 6 h/tydzień na osobę, rozłożone na pon.-pt. Przerwa 22.12-03.01 jest założeniem zespołu. Kamienie milowe wskazują początek dnia roboczego po zakończeniu poprzedników. Godziny w nazwach i notatkach są nakładem; 100% przydziału oznacza limit 1,2 h/dzień, nie etat 8 h/dzień. Start i kalendarz wymagają uzgodnienia.]]></description>
+    <view zooming-state="default:6" id="gantt-chart">
+        <field id="tpd3" name="Nazwa zadania" width="432" order="0"/>
+        <field id="tpd4" name="Data rozpoczęcia" width="88" order="1"/>
+        <field id="tpd5" name="Data zakończenia" width="88" order="2"/>
+        <field id="tpd6" name="Czas trwania" width="44" order="3"/>
+        <field id="tpd8" name="Koordynator" width="118" order="4"/>
+        <field id="tpd9" name="Poprzednicy" width="90" order="5"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Osoba" width="250" order="0"/>
+        <field id="1" name="Domyślna rola" width="126" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+        <date year="2026" month="11" date="11" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="22" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="23" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="24" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="25" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="26" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="27" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2027" month="1" date="1" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2027" month="1" date="2" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2027" month="1" date="3" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+        <date year="2027" month="1" date="6" type="HOLIDAY"><![CDATA[Dzień wolny / przerwa zespołu]]></date>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="101" uid="35b39b4db537451a88a45a493589c097" name="1. Analiza i domknięcie wymagań" color="#283548" meeting="false" start="2026-10-13" duration="9" complete="0" expand="true">
+            <task id="0" uid="ecec1837425f4e84a36384f5d7faa91e" name="T01. Uzgodnić wymagania i scenariusze odbioru [6 h]" color="#bd3b4b" meeting="false" start="2026-10-13" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Jakub Chmiel. Wymagania: RF-01..08; RNF-01..04. Nakład: 6 h. Czas: 5 dni rob. Poprzedniki FS: brak. Zapas CPM: 0 dni. Kryterium: Lista wymagań i scenariuszy obejmuje cały zakres MVP.]]></notes>
+                <depend id="1" type="2" difference="0" hardness="Strong"/>
+                <depend id="2" type="2" difference="0" hardness="Strong"/>
+                <depend id="3" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="1" uid="e2b55cf71d054a6a9a0e46540c8e08cf" name="T02. Sprawdzić odczyt API i lokalne wywołanie LLM [4 h]" color="#3976b8" meeting="false" start="2026-10-20" duration="4" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kornel Barć. Wymagania: RF-04,07; RNF-02. Nakład: 4 h. Czas: 4 dni rob. Poprzedniki FS: T01. Zapas CPM: 1 dni. Kryterium: Skrypt odczytuje próbkę API i uzyskuje odpowiedź modelu; zapisano wynik próby.]]></notes>
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="102" uid="4104ba16f5ad47c880a678e11c5f01d2" name="2. Projekt rozwiązania" color="#283548" meeting="false" start="2026-10-20" duration="5" complete="0" expand="true">
+            <task id="2" uid="53f156e0110a47e9954d9ec29a6527b1" name="T03. Zaprojektować architekturę i schemat SQLite [6 h]" color="#bd3b4b" meeting="false" start="2026-10-20" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Jakub Czarnik. Wymagania: RF-01..08; RNF-01,03. Nakład: 6 h. Czas: 5 dni rob. Poprzedniki FS: T01. Zapas CPM: 0 dni. Kryterium: ERD i podział modułów określają relacje i izolację danych kont.]]></notes>
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="3" uid="17de4211a7204f0ebc77f03ec64ea732" name="T04. Przygotować makiety paneli i przebieg ankiety [6 h]" color="#bd3b4b" meeting="false" start="2026-10-20" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Błażej Gołda. Wymagania: RF-01..08. Nakład: 6 h. Czas: 5 dni rob. Poprzedniki FS: T01. Zapas CPM: 0 dni. Kryterium: Makiety pokazują przejście od rejestracji do rankingu i czatu.]]></notes>
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="4" uid="24c0e861a489433ea956d6fa949ed63c" name="M1. Specyfikacja i projekt gotowe" color="#bd3b4b" meeting="true" start="2026-10-27" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Punkt odbioru. Wymagania: . Nakład: 0 h. Czas: 0 dni rob. Poprzedniki FS: T02, T03, T04. Zapas CPM: 0 dni. Kryterium: Uzgodnione wymagania, ERD, makiety i wynik próby technicznej.]]></notes>
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="103" uid="988b1850998442fbb558851d721bece6" name="3. Pierwszy działający przyrost MVP" color="#283548" meeting="false" start="2026-10-27" duration="24" complete="0" expand="true">
+            <task id="5" uid="9207362ef4814663a22ec0ca8ba787e6" name="T05. Uruchomić Docker Compose i utworzyć bazę [6 h]" color="#bd3b4b" meeting="false" start="2026-10-27" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kamil Harczuk. Wymagania: RNF-01,03. Nakład: 6 h. Czas: 5 dni rob. Poprzedniki FS: M1. Zapas CPM: 0 dni. Kryterium: Jedna komenda uruchamia Streamlit, SQLite i Ollamę; baza przeżywa restart.]]></notes>
+                <depend id="6" type="2" difference="0" hardness="Strong"/>
+                <depend id="7" type="2" difference="0" hardness="Strong"/>
+                <depend id="8" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="6" uid="1d0e7312a6744e5bbbd8e68aeed5deda" name="T06. Wykonać konta i profil z wynikami kandydata [8 h]" color="#bd3b4b" meeting="false" start="2026-11-03" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Jakub Czarnik. Wymagania: RF-01,02; RNF-04. Nakład: 8 h. Czas: 7 dni rob. Poprzedniki FS: T05. Zapas CPM: 0 dni. Kryterium: Rejestracja, logowanie i zapis ocen działają; konto odczytuje tylko własny profil.]]></notes>
+                <depend id="9" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="7" uid="09962403ecdc49bfac6fa44bbd739766" name="T07. Pobrać i ujednolicić oferty studiów z API [8 h]" color="#bd3b4b" meeting="false" start="2026-11-03" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kornel Barć. Wymagania: RF-04; RNF-02. Nakład: 8 h. Czas: 7 dni rob. Poprzedniki FS: T05. Zapas CPM: 0 dni. Kryterium: Import zapisuje katalog bez duplikatów, źródła i datę; błąd nie usuwa danych.]]></notes>
+                <depend id="9" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="8" uid="2e0a2f9f239743a6b9da595df897e4b9" name="T08. Zbudować zapisywaną ankietę i katalog ofert [8 h]" color="#bd3b4b" meeting="false" start="2026-11-03" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Błażej Gołda. Wymagania: RF-03,04. Nakład: 8 h. Czas: 7 dni rob. Poprzedniki FS: T05. Zapas CPM: 0 dni. Kryterium: Ankieta jest przypisana do konta, można ją powtórzyć; katalog pokazuje oferty.]]></notes>
+                <depend id="9" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="9" uid="725cf9cfedd64ce38c167a82a69ecb83" name="T09. Obliczyć ranking TOP 10 z uzasadnieniami [6 h]" color="#bd3b4b" meeting="false" start="2026-11-13" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Jakub Chmiel. Wymagania: RF-05. Nakład: 6 h. Czas: 5 dni rob. Poprzedniki FS: T06, T07, T08. Zapas CPM: 0 dni. Kryterium: Pełny scenariusz zwraca do 10 kierunków z dopasowaniem i uzasadnieniem.]]></notes>
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="10" uid="68a890dd30144a7db5011531fe297bc2" name="T10. Zintegrować i sprawdzić główny scenariusz MVP [4 h]" color="#bd3b4b" meeting="false" start="2026-11-20" duration="4" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kamil Harczuk. Wymagania: RF-01..05; RNF-01,03. Nakład: 4 h. Czas: 4 dni rob. Poprzedniki FS: T09. Zapas CPM: 0 dni. Kryterium: Na nowym koncie: profil, ankieta, ranking i ponowne odczytanie zapisanych danych.]]></notes>
+                <depend id="11" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="11" uid="117df2f49bd04600a04415cf78217c76" name="T11. Usunąć blokery MVP w rezerwie integracyjnej [3,6 h]" color="#d39a24" meeting="false" start="2026-11-26" duration="3" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kamil Harczuk. Wymagania: RNF-01. Nakład: 3,6 h. Czas: 3 dni rob. Poprzedniki FS: T10. Zapas CPM: 0 dni. Kryterium: Zamknięto blokujące usterki albo pozostawiono niewykorzystaną rezerwę.]]></notes>
+                <depend id="12" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="12" uid="52726bd078f74562a38b8758ae346bf9" name="M2. Pierwszy działający przyrost odebrany" color="#bd3b4b" meeting="true" start="2026-12-01" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Punkt odbioru. Wymagania: . Nakład: 0 h. Czas: 0 dni rob. Poprzedniki FS: T11. Zapas CPM: 0 dni. Kryterium: Scenariusz od konta do zapisanego rankingu przechodzi odbiór.]]></notes>
+                <depend id="13" type="2" difference="0" hardness="Strong"/>
+                <depend id="14" type="2" difference="0" hardness="Strong"/>
+                <depend id="15" type="2" difference="0" hardness="Strong"/>
+                <depend id="19" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="104" uid="b19fe2f5678242f9b0366ae699cac803" name="4. Rozbudowa funkcji" color="#283548" meeting="false" start="2026-12-01" duration="10" complete="0" expand="true">
+            <task id="13" uid="3a6b240b414e469eac36834f4982bf74" name="T12. Rozbudować reguły rankingu i ocenę ograniczeń [10 h]" color="#3976b8" meeting="false" start="2026-12-01" duration="9" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Jakub Chmiel. Wymagania: RF-05,08. Nakład: 10 h. Czas: 9 dni rob. Poprzedniki FS: M2. Zapas CPM: 1 dni. Kryterium: Reguły uwzględniają przedmioty i kwalifikacje; procent nie oznacza szansy przyjęcia.]]></notes>
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+                <depend id="17" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="14" uid="5de57f4657e64e8b851cf972365f0e42" name="T13. Połączyć czat LLM z profilem i bazą kierunków [12 h]" color="#bd3b4b" meeting="false" start="2026-12-01" duration="10" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kornel Barć. Wymagania: RF-07,08; RNF-02,04. Nakład: 12 h. Czas: 10 dni rob. Poprzedniki FS: M2. Zapas CPM: 0 dni. Kryterium: Czat zna własny profil i oferty, wskazuje źródła; zmiany preferencji są kontrolowane.]]></notes>
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+                <depend id="17" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="15" uid="d24d4ea3643947fc8d61bd2232e424c4" name="T14. Dodać filtry, mapę odległości i ulubione [10 h]" color="#3976b8" meeting="false" start="2026-12-01" duration="9" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Błażej Gołda. Wymagania: RF-04,06. Nakład: 10 h. Czas: 9 dni rob. Poprzedniki FS: M2. Zapas CPM: 3 dni. Kryterium: Filtry i wybór lokalizacji działają; ulubione są zapisane tylko na koncie właściciela.]]></notes>
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="105" uid="779eec8c90994d4cb1ee0e611bafac25" name="5. Integracja, testy i poprawki" color="#283548" meeting="false" start="2026-12-15" duration="14" complete="0" expand="true">
+            <task id="16" uid="0a3b45c2b3c94c838e8e8d205991074d" name="T15. Sprawdzić integrację, prywatność i drugi komputer [6 h]" color="#3976b8" meeting="false" start="2026-12-15" duration="5" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kamil Harczuk. Wymagania: RNF-01..04. Nakład: 6 h. Czas: 5 dni rob. Poprzedniki FS: T12, T13, T14. Zapas CPM: 2 dni. Kryterium: Raport obejmuje izolację kont, restart danych i odtworzenie aplikacji z instrukcji.]]></notes>
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="17" uid="96e3995472bd4bf7acce2c1166399a17" name="T16. Porównać reguły, LLM i metodę łączoną [8 h]" color="#bd3b4b" meeting="false" start="2026-12-15" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Jakub Chmiel. Wymagania: RF-05,07,08; RNF-02. Nakład: 8 h. Czas: 7 dni rob. Poprzedniki FS: T12, T13. Zapas CPM: 0 dni. Kryterium: Dla tych samych profili zapisano jakość rekomendacji, błędy i czas odpowiedzi.]]></notes>
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="18" uid="4b00f7dca7a44cda84f84cf62693f12f" name="T17. Poprawić błędy i powtórzyć testy odbioru [8 h]" color="#bd3b4b" meeting="false" start="2027-01-07" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Jakub Czarnik. Wymagania: RF-01..08; RNF-01..04. Nakład: 8 h. Czas: 7 dni rob. Poprzedniki FS: T15, T16. Zapas CPM: 0 dni. Kryterium: Zamknięto usterki blokujące; powtórzone scenariusze mają zapisany wynik.]]></notes>
+                <depend id="20" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="106" uid="414d0c9e366347558d2bd37d723951bc" name="6. Dokumentacja i oddanie" color="#283548" meeting="false" start="2026-12-01" duration="31" complete="0" expand="true">
+            <task id="19" uid="7dd737cc62b14568a3681629cc6af6fc" name="T18. Opisać architekturę, algorytm i uruchomienie [8 h]" color="#3976b8" meeting="false" start="2026-12-01" duration="7" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kamil Harczuk. Wymagania: RNF-01,03. Nakład: 8 h. Czas: 7 dni rob. Poprzedniki FS: M2. Zapas CPM: 17 dni. Kryterium: Szkic rozdziałów 4.1-4.5 i README obejmuje strukturę systemu i uruchomienie.]]></notes>
+                <depend id="20" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="20" uid="ba6fbb4b2a52481180189a2536918e2c" name="T19. Zamknąć dokumentację i przygotować demonstrację [4 h]" color="#bd3b4b" meeting="false" start="2027-01-18" duration="4" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Błażej Gołda. Wymagania: RF-01..08. Nakład: 4 h. Czas: 4 dni rob. Poprzedniki FS: T17, T18. Zapas CPM: 0 dni. Kryterium: Dokumentacja zawiera wyniki testów, wkład osób i końcowe widoki; demo działa.]]></notes>
+                <depend id="21" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="21" uid="3e62077968e44bb0955d8ef036598cb9" name="T20. Wykorzystać końcową rezerwę na poprawki [3,6 h]" color="#d39a24" meeting="false" start="2027-01-22" duration="3" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Kamil Harczuk. Wymagania: RNF-01. Nakład: 3,6 h. Czas: 3 dni rob. Poprzedniki FS: T19. Zapas CPM: 0 dni. Kryterium: Usunięto końcowe blokery lub zachowano niewykorzystany bufor.]]></notes>
+                <depend id="22" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="22" uid="5f7e9789d49347a7a40a1f82cec86bd7" name="M3. Projekt i dokumentacja gotowe do oddania" color="#bd3b4b" meeting="true" start="2027-01-27" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+                <notes><![CDATA[Właściciel: Punkt odbioru. Wymagania: . Nakład: 0 h. Czas: 0 dni rob. Poprzedniki FS: T20. Zapas CPM: 0 dni. Kryterium: Działająca aplikacja, źródła, dokumentacja i demonstracja są gotowe.]]></notes>
+            </task>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Jakub Chmiel" function="Default:0" contacts="" phone=""/>
+        <resource id="1" name="Jakub Czarnik" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Błażej Gołda" function="Default:0" contacts="" phone=""/>
+        <resource id="3" name="Kornel Barć" function="Default:0" contacts="" phone=""/>
+        <resource id="4" name="Kamil Harczuk" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="0" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="9" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="0" function="Default:0" responsible="true" load="92.593"/>
+        <allocation task-id="17" resource-id="0" function="Default:0" responsible="true" load="95.238"/>
+        <allocation task-id="2" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="6" resource-id="1" function="Default:0" responsible="true" load="95.238"/>
+        <allocation task-id="18" resource-id="1" function="Default:0" responsible="true" load="95.238"/>
+        <allocation task-id="3" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="8" resource-id="2" function="Default:0" responsible="true" load="95.238"/>
+        <allocation task-id="15" resource-id="2" function="Default:0" responsible="true" load="92.593"/>
+        <allocation task-id="20" resource-id="2" function="Default:0" responsible="true" load="83.333"/>
+        <allocation task-id="1" resource-id="3" function="Default:0" responsible="true" load="83.333"/>
+        <allocation task-id="7" resource-id="3" function="Default:0" responsible="true" load="95.238"/>
+        <allocation task-id="14" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="10" resource-id="4" function="Default:0" responsible="true" load="83.333"/>
+        <allocation task-id="11" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="16" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="19" resource-id="4" function="Default:0" responsible="true" load="95.238"/>
+        <allocation task-id="21" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous>
+        <previous-tasks name="Plan bazowy - propozycja 21.11.2026">
+            <previous-task id="101" start="2026-10-13" duration="9" meeting="false" super="true"/>
+            <previous-task id="102" start="2026-10-20" duration="5" meeting="false" super="true"/>
+            <previous-task id="103" start="2026-10-27" duration="24" meeting="false" super="true"/>
+            <previous-task id="104" start="2026-12-01" duration="10" meeting="false" super="true"/>
+            <previous-task id="105" start="2026-12-15" duration="14" meeting="false" super="true"/>
+            <previous-task id="106" start="2026-12-01" duration="31" meeting="false" super="true"/>
+            <previous-task id="0" start="2026-10-13" duration="5" meeting="false" super="false"/>
+            <previous-task id="1" start="2026-10-20" duration="4" meeting="false" super="false"/>
+            <previous-task id="2" start="2026-10-20" duration="5" meeting="false" super="false"/>
+            <previous-task id="3" start="2026-10-20" duration="5" meeting="false" super="false"/>
+            <previous-task id="4" start="2026-10-27" duration="0" meeting="true" super="false"/>
+            <previous-task id="5" start="2026-10-27" duration="5" meeting="false" super="false"/>
+            <previous-task id="6" start="2026-11-03" duration="7" meeting="false" super="false"/>
+            <previous-task id="7" start="2026-11-03" duration="7" meeting="false" super="false"/>
+            <previous-task id="8" start="2026-11-03" duration="7" meeting="false" super="false"/>
+            <previous-task id="9" start="2026-11-13" duration="5" meeting="false" super="false"/>
+            <previous-task id="10" start="2026-11-20" duration="4" meeting="false" super="false"/>
+            <previous-task id="11" start="2026-11-26" duration="3" meeting="false" super="false"/>
+            <previous-task id="12" start="2026-12-01" duration="0" meeting="true" super="false"/>
+            <previous-task id="13" start="2026-12-01" duration="9" meeting="false" super="false"/>
+            <previous-task id="14" start="2026-12-01" duration="10" meeting="false" super="false"/>
+            <previous-task id="15" start="2026-12-01" duration="9" meeting="false" super="false"/>
+            <previous-task id="16" start="2026-12-15" duration="5" meeting="false" super="false"/>
+            <previous-task id="17" start="2026-12-15" duration="7" meeting="false" super="false"/>
+            <previous-task id="18" start="2027-01-07" duration="7" meeting="false" super="false"/>
+            <previous-task id="19" start="2026-12-01" duration="7" meeting="false" super="false"/>
+            <previous-task id="20" start="2027-01-18" duration="4" meeting="false" super="false"/>
+            <previous-task id="21" start="2027-01-22" duration="3" meeting="false" super="false"/>
+            <previous-task id="22" start="2027-01-27" duration="0" meeting="true" super="false"/>
+        </previous-tasks>
+    </previous>
+    <roles roleset-name="Default"/>
+</project>
